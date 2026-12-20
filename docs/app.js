@@ -2,6 +2,7 @@
   const CATS = ["飲料店", "餐廳", "超商", "網購", "信用卡支付", "量販百貨", "生活旅遊"];
   const REGIONS = ["全台灣", "北部", "中部", "南部", "東部", "離島"];
   const WEEK = "日一二三四五六";
+  // ⚠️ 下面這些規則星歷 App 也有一份（~/專案/個人總覽/Overview/Models/Deals.swift 的 DealsMath），改一邊要改兩邊
   const SOON_DAYS = 2; // 今天、明天、後天截止算「快截止」
   const $ = (id) => document.getElementById(id);
   const store = {
