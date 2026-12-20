@@ -1,0 +1,272 @@
+{
+ "updated": "2026-12-20T18:01+08:00",
+ "count": 14,
+ "deals": [
+  {
+   "merchant": "拿坡里",
+   "deal": "大披薩$199、6塊雞$209",
+   "tag": "$199",
+   "category": "餐廳",
+   "start": "",
+   "end": "2026-12-20",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1797146417-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797146417.A.2A3.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 拿坡里月月慶12/11-12/20",
+   "posted": 1797146417
+  },
+  {
+   "merchant": "萊爾富",
+   "deal": "限時殺",
+   "tag": "限時殺",
+   "category": "超商",
+   "start": "",
+   "end": "2026-12-20",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1797470701-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797470701.A.E3B.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 萊爾富限時/7-11超值/全家康康 12/16~22",
+   "posted": 1797470701
+  },
+  {
+   "merchant": "7-11",
+   "deal": "超值五六日",
+   "tag": "超值五六日",
+   "category": "超商",
+   "start": "2026-12-18",
+   "end": "2026-12-20",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1797470701-1",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797470701.A.E3B.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 萊爾富限時/7-11超值/全家康康 12/16~22",
+   "posted": 1797470701
+  },
+  {
+   "merchant": "全家",
+   "deal": "康康五",
+   "tag": "康康五",
+   "category": "超商",
+   "start": "2026-12-18",
+   "end": "2026-12-22",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1797470701-2",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797470701.A.E3B.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 萊爾富限時/7-11超值/全家康康 12/16~22",
+   "posted": 1797470701
+  },
+  {
+   "merchant": "全家",
+   "deal": "扣款10元兌換50元禮物卡",
+   "tag": "10元變50元",
+   "category": "超商",
+   "start": "",
+   "end": "2026-12-25",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "https://tsbk.tw/9xxq7v",
+   "id": "1796964122-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1796964122.A.EEB.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 台新卡【10元變50元】<分眾>",
+   "posted": 1796964122
+  },
+  {
+   "merchant": "GoShare",
+   "deal": "騎乘金25倍",
+   "tag": "25倍",
+   "category": "生活旅遊",
+   "start": "",
+   "end": "2026-12-25",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1796984861-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1796984861.A.D3B.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] GoShare 騎乘金 25x1",
+   "posted": 1796984861
+  },
+  {
+   "merchant": "福勝亭",
+   "deal": "買定食送定食，雙人套餐360元",
+   "tag": "買一送一",
+   "category": "餐廳",
+   "start": "",
+   "end": "2026-12-27",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1797424320-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797424320.A.45B.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 福勝亭截圖優惠360元",
+   "posted": 1797424320
+  },
+  {
+   "merchant": "Hami Pay",
+   "deal": "打卡領20點，1點抵1元",
+   "tag": "免費",
+   "category": "生活旅遊",
+   "start": "",
+   "end": "2026-12-27",
+   "regions": [
+    "北部"
+   ],
+   "place": "板橋",
+   "code": "",
+   "link": "https://hamipay.cht.com.tw/event/2026Q4/map/index.html",
+   "id": "1796958219-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1796958219.A.B67.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 板橋耶誕城免費20點 Hami Point",
+   "posted": 1796958219
+  },
+  {
+   "merchant": "壽山動物園",
+   "deal": "穿著老虎造型服裝或配戴老虎相關配件免費入園",
+   "tag": "免費",
+   "category": "生活旅遊",
+   "start": "",
+   "end": "2026-12-27",
+   "regions": [
+    "南部"
+   ],
+   "place": "高雄",
+   "code": "",
+   "link": "",
+   "id": "1797610211-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797610211.A.895.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 壽山動物園 扮老虎免費入園",
+   "posted": 1797610211
+  },
+  {
+   "merchant": "IKEA",
+   "deal": "買200以上主餐送兒童餐",
+   "tag": "免費",
+   "category": "量販百貨",
+   "start": "",
+   "end": "2026-12-30",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "https://reurl.cc/EWzGYm",
+   "id": "1797032080-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797032080.A.3F1.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報]IKEA 12/11-12/30  買200以上主餐送兒童餐",
+   "posted": 1797032080
+  },
+  {
+   "merchant": "熊貓foodpanda",
+   "deal": "輸入優惠碼享指定專區品項 $0 元",
+   "tag": "$0",
+   "category": "餐廳",
+   "start": "",
+   "end": "2026-12-31",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "吉野家請你吃",
+   "link": "",
+   "id": "1797396126-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797396126.A.0DC.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 熊貓pro專屬 吉野家牛丼免費招待",
+   "posted": 1797396126
+  },
+  {
+   "merchant": "故宮南院",
+   "deal": "免費參觀",
+   "tag": "免費",
+   "category": "生活旅遊",
+   "start": "",
+   "end": "2027-01-01",
+   "regions": [
+    "南部"
+   ],
+   "place": "故宮南院",
+   "code": "",
+   "link": "https://www.facebook.com/npmsouth",
+   "id": "1797365776-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797365776.A.889.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 故宮南院 12/28 116/0101 免費參觀",
+   "posted": 1797365776
+  },
+  {
+   "merchant": "FOCUS",
+   "deal": "憑車票或非臺南市民身分換100元餐廳券",
+   "tag": "100元",
+   "category": "餐廳",
+   "start": "",
+   "end": "2027-01-07",
+   "regions": [
+    "南部"
+   ],
+   "place": "台南",
+   "code": "",
+   "link": "https://www.focusquare.com.tw/news.php?act=view&no=250",
+   "id": "1797145868-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797145868.A.AC1.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 台南Focus台南旅客100元餐廳抵用券",
+   "posted": 1797145868
+  },
+  {
+   "merchant": "蝦皮",
+   "deal": "GTA6 1720元",
+   "tag": "1720元",
+   "category": "網購",
+   "start": "",
+   "end": "2027-01-10",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1797054332-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797054332.A.BE5.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 蝦皮直營 GTA6 1720元",
+   "posted": 1797054332
+  }
+ ]
+}
