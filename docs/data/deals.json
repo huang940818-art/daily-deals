@@ -1,63 +1,25 @@
 {
- "updated": "2026-12-20T18:01+08:00",
- "count": 14,
+ "updated": "2026-12-21T08:05+08:00",
+ "count": 12,
  "deals": [
   {
-   "merchant": "拿坡里",
-   "deal": "大披薩$199、6塊雞$209",
-   "tag": "$199",
-   "category": "餐廳",
+   "merchant": "蝦皮",
+   "deal": "今天簽到加送5蝦幣",
+   "tag": "5蝦幣",
+   "category": "網購",
    "start": "",
-   "end": "2026-12-20",
+   "end": "2026-12-21",
    "regions": [
     "全台"
    ],
    "place": "",
    "code": "",
    "link": "",
-   "id": "1797146417-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797146417.A.2A3.html",
+   "id": "1797784995-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797784995.A.7F6.html",
    "source_name": "PTT 省錢板",
-   "source_title": "[情報] 拿坡里月月慶12/11-12/20",
-   "posted": 1797146417
-  },
-  {
-   "merchant": "萊爾富",
-   "deal": "限時殺",
-   "tag": "限時殺",
-   "category": "超商",
-   "start": "",
-   "end": "2026-12-20",
-   "regions": [
-    "全台"
-   ],
-   "place": "",
-   "code": "",
-   "link": "",
-   "id": "1797470701-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797470701.A.E3B.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] 萊爾富限時/7-11超值/全家康康 12/16~22",
-   "posted": 1797470701
-  },
-  {
-   "merchant": "7-11",
-   "deal": "超值五六日",
-   "tag": "超值五六日",
-   "category": "超商",
-   "start": "2026-12-18",
-   "end": "2026-12-20",
-   "regions": [
-    "全台"
-   ],
-   "place": "",
-   "code": "",
-   "link": "",
-   "id": "1797470701-1",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797470701.A.E3B.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] 萊爾富限時/7-11超值/全家康康 12/16~22",
-   "posted": 1797470701
+   "source_title": "[情報] 蝦皮今天簽到加送5蝦幣",
+   "posted": 1797784995
   },
   {
    "merchant": "全家",
