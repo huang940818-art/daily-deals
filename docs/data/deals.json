@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-21T08:05+08:00",
- "count": 12,
+ "updated": "2026-12-22T08:05+08:00",
+ "count": 14,
  "deals": [
   {
-   "merchant": "蝦皮",
-   "deal": "今天簽到加送5蝦幣",
-   "tag": "5蝦幣",
-   "category": "網購",
+   "merchant": "星巴克",
+   "deal": "買兩杯大杯以上且口味一致，其中一杯招待",
+   "tag": "買一送一",
+   "category": "飲料店",
    "start": "",
-   "end": "2026-12-21",
+   "end": "2026-12-22",
    "regions": [
     "全台"
    ],
    "place": "",
    "code": "",
    "link": "",
-   "id": "1797784995-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797784995.A.7F6.html",
+   "id": "1797852472-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797852472.A.1C5.html",
    "source_name": "PTT 省錢板",
-   "source_title": "[情報] 蝦皮今天簽到加送5蝦幣",
-   "posted": 1797784995
+   "source_title": "[情報] 星巴克 12/22買一送一",
+   "posted": 1797852472
   },
   {
    "merchant": "全家",
@@ -174,6 +174,25 @@
    "posted": 1797396126
   },
   {
+   "merchant": "JCB悠遊聯名卡",
+   "deal": "自動加值10%現金回饋",
+   "tag": "回饋10%",
+   "category": "信用卡支付",
+   "start": "",
+   "end": "2026-12-31",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "https://ezweb.easycard.com.tw/Event01/JCBMainServlet",
+   "id": "1797817377-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797817377.A.794.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 12月第三輪JCB悠遊聯名卡自動加值10%回饋",
+   "posted": 1797817377
+  },
+  {
    "merchant": "故宮南院",
    "deal": "免費參觀",
    "tag": "免費",
@@ -191,6 +210,25 @@
    "source_name": "PTT 省錢板",
    "source_title": "[情報] 故宮南院 12/28 116/0101 免費參觀",
    "posted": 1797365776
+  },
+  {
+   "merchant": "全家",
+   "deal": "Fami!ce霜淇林2支$55",
+   "tag": "買一送一",
+   "category": "超商",
+   "start": "",
+   "end": "2027-01-05",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1797833965-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797833965.A.288.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 全家即期 Fami!ce霜淇林2支$55",
+   "posted": 1797833965
   },
   {
    "merchant": "FOCUS",
