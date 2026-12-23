@@ -2235,26 +2235,12 @@
 "ts": 1797821998
 },
 "https://www.ptt.cc/bbs/Lifeismoney/M.1797824197.A.B5F.html": {
-"checked": 1797897914,
+"checked": 1797984310,
 "dead_push": false,
-"deals": [
-{
-"category": "超商",
-"code": "",
-"deal": "加好友送中杯熱拿鐵",
-"end": "2026-12-21",
-"end_evidence": "限時加碼暖心回饋新好友，數量有限，送完為止！",
-"link": "https://i-sharing-holiday-2026-part4.prod.linebot-tech.com/line-auth?from=app",
-"merchant": "7-11",
-"place": "",
-"regions": [
-"全台"
+"deals": [],
+"dropped": [
+"沒有截止日"
 ],
-"start": "",
-"tag": "免費"
-}
-],
-"dropped": [],
 "links": [
 "https://i-sharing-holiday-2026-part4.prod.linebot-tech.com/line-auth?from=app",
 "https://i.imgur.com/rpSZCPh.jpeg",
@@ -2267,8 +2253,8 @@
 "category": "飲料店",
 "code": "",
 "deal": "加好友送中杯熱拿鐵",
-"end": "2026-12-21",
-"end_evidence": "限時加碼暖心回饋新好友，數量有限，送完為止！",
+"end": "",
+"end_evidence": "",
 "link": "https://i-sharing-holiday-2026-part4.prod.linebot-tech.com/line-auth?from=app",
 "merchant": "7-11",
 "place": "",
@@ -2280,7 +2266,7 @@
 }
 ],
 "text": "作者devil115789 (Miso)看板Lifeismoney標題[情報] 加好友免費7-11中熱拿時間Mon Dec 21 11:36:33 2026\n\nQ:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)\nA:無\n\n    加好友送7-ELEVEN拿鐵咖啡！\n    聖誕愛分享！首次加入愛．Sharing LINE 官方帳號，立即送中杯熱拿鐵咖啡\n    限時加碼暖心回饋新好友，數量有限，送完為止！\n\n    立即點擊活動圖片或連結：\nhttps://i-sharing-holiday-2026-part4.prod.linebot-tech.com/line-auth?from=app\n\n    小提醒：若瞬間人流較多，可能會影響序號發送速度，系統將依序派發，請耐心稍候喔\n\nhttps://i.imgur.com/rpSZCPh.jpeg\n\nhttps://i.imgur.com/KVioZ4q.jpeg\n\nhttps://i.imgur.com/CeebMgv.jpeg\n-----\nSent from JPTT on my iPhone\n\n--",
-"title": "[情報] 加好友免費7-11中熱拿（重複待刪）",
+"title": "[情報] 加好友免費7-11中熱拿isharing第二篇",
 "ts": 1797824197
 },
 "https://www.ptt.cc/bbs/Lifeismoney/M.1797828215.A.5D4.html": {
@@ -2482,5 +2468,246 @@
 "text": "作者axian729 (蝦勾)看板Lifeismoney標題[情報] LP3 紅蝦皮時間Mon Dec 21 23:09:48 2026\n紅蝦皮+3\n現主時出現了\nhttps://i.mopix.cc/ZrNCfJ.jpg\n\nGet\nhttps://i.mopix.cc/MMvmMX.jpg\n--",
 "title": "[情報] LP3 紅蝦皮",
 "ts": 1797865790
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1797923020.A.36F.html": {
+"checked": 1797984311,
+"dead_push": false,
+"deals": [
+{
+"category": "飲料店",
+"code": "",
+"deal": "百香雙響砲第二杯0元",
+"end": "2026-12-23",
+"end_evidence": "明天12/23 Coco都可百香雙響砲第二杯0元",
+"link": "",
+"merchant": "Coco都可",
+"place": "",
+"regions": [
+"全台"
+],
+"start": "",
+"tag": "第二杯0元"
+}
+],
+"dropped": [],
+"links": [
+"https://i.verb.tw/qe00CVKG.jpg"
+],
+"model": "free-ai",
+"raw": [
+{
+"category": "飲料店",
+"code": "",
+"deal": "百香雙響砲第二杯0元",
+"end": "2026-12-23",
+"end_evidence": "明天12/23 Coco都可百香雙響砲第二杯0元",
+"link": "",
+"merchant": "Coco都可",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "第二杯0元"
+}
+],
+"text": "作者asd63312337 (幸運草)看板Lifeismoney標題[情報] 12/23 Coco都可 百香雙響砲第二杯0元時間Tue Dec 22 15:03:38 2026\n明天12/23 Coco都可百香雙響砲第二杯0元\n現在一杯75元 買兩杯=一杯37.5元\n這大概是Coco最多人推薦的飲品吧\nhttps://i.verb.tw/qe00CVKG.jpg\n\n--",
+"title": "[情報] 12/23 Coco都可 百香雙響砲第二杯0元",
+"ts": 1797923020
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1797923366.A.702.html": {
+"checked": 1797984315,
+"dead_push": false,
+"deals": [
+{
+"category": "超商",
+"code": "",
+"deal": "首次加入愛．Sharing LINE 官方帳號送中杯熱拿鐵",
+"end": "2026-12-22",
+"end_evidence": "數量有限，送完為止！",
+"link": "https://i-sharing-holiday-2026-part4.prod.linebot-tech.com/line-auth?from=app",
+"merchant": "7-11",
+"place": "",
+"regions": [
+"全台"
+],
+"start": "",
+"tag": "免費"
+}
+],
+"dropped": [],
+"links": [
+"https://i-sharing-holiday-2026-part4.prod.linebot-tech.com/line-auth?from=app"
+],
+"model": "free-ai",
+"raw": [
+{
+"category": "飲料店",
+"code": "",
+"deal": "首次加入愛．Sharing LINE 官方帳號送中杯熱拿鐵",
+"end": "2026-12-22",
+"end_evidence": "數量有限，送完為止！",
+"link": "https://i-sharing-holiday-2026-part4.prod.linebot-tech.com/line-auth?from=app",
+"merchant": "7-11",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "免費"
+}
+],
+"text": "作者deathleave (飛阿小飛俠)看板Lifeismoney標題[情報] 加入isharing好友送7-11拿鐵時間Tue Dec 22 15:09:24 2026\n    加好友送7-ELEVEN拿鐵咖啡！\n    聖誕愛分享！首次加入愛．Sharing LINE 官方帳號，立即送中杯熱拿鐵咖啡\n\n    限時加碼暖心回饋新好友，數量有限，送完為止！\n\n    立即點擊活動圖片或連結：\nhttps://i-sharing-holiday-2026-part4.prod.linebot-tech.com/line-auth?from=app\n\n剛剛領還有！\n\n--",
+"title": "[情報] 加入isharing好友送7-11拿鐵 第三篇",
+"ts": 1797923366
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1797925551.A.426.html": {
+"checked": 1797984315,
+"dead_push": false,
+"deals": [],
+"dropped": [
+"截止日證據對不上："
+],
+"links": [
+"https://www.lg.com/tw/monitors/ultragear-gaming/27g411a-b/"
+],
+"model": "free-ai",
+"raw": [
+{
+"category": "量販百貨",
+"code": "",
+"deal": "新會員95折券，有國泰CUBE再領5%",
+"end": "2026-12-31",
+"end_evidence": "",
+"link": "https://www.lg.com/tw/monitors/ultragear-gaming/27g411a-b/",
+"merchant": "LG",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "95折"
+}
+],
+"text": "作者Satanailll03 (Satanailll03)看板Lifeismoney標題[情報] LG 27G411A 27吋螢幕 2608元時間Tue Dec 22 15:45:49 2026\nhttps://www.lg.com/tw/monitors/ultragear-gaming/27g411a-b/\n\n主要規格27吋FHD@144HZ sRGB 99%\nHDMI+DP都有\n應該可以算是不錯的文書用或第二螢幕\n官網價2890\n新會員會有一張95折券\n此時會變2745元\n如果有國泰CUBE的話再領券5%\n可以等同變2608元\n這價格我自己查同規格是差不多最低了..\n\n--",
+"title": "[情報] LG 27G411A 27吋螢幕 2608元",
+"ts": 1797925551
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1797956118.A.484.html": {
+"checked": 1797984320,
+"dead_push": false,
+"deals": [],
+"dropped": [
+"商家不在原文：元大銀行"
+],
+"links": [
+"https://i.mopix.cc/Y26s54.jpg",
+"https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c848",
+"https://i.mopix.cc/mIOtgm.jpg",
+"https://i.mopix.cc/YKYPia.jpg",
+"https://i.mopix.cc/Usop5U.jpg",
+"https://i.mopix.cc/p8FJpH.jpg"
+],
+"model": "free-ai",
+"raw": [
+{
+"category": "信用卡支付",
+"code": "",
+"deal": "指定通路單筆實付滿168元領券兌換50元儲值金",
+"end": "2026-12-31",
+"end_evidence": "2026/10/08–2026/12/31",
+"link": "https://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c848",
+"merchant": "元大銀行",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "回饋50元"
+}
+],
+"text": "作者blueslovetw (YuPinLove )看板Lifeismoney標題[情報] 「元大卡好刷 食在賺五十」iPASS MONEY時間Wed Dec 23 00:15:16 2026\nQ:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)\nA:無\n\n情報：「元大卡好刷 食在賺五十」\n搭配 iPASS MONEY 綁定元大信用卡交易\nhttps://i.mopix.cc/Y26s54.jpg\n\n網站活動頁\nhttps://www.yuantabank.com.tw/bank/creditCard/promotionActivity/in.do?id=6c848\n8f36d00000190e0\n\n元大商業銀行活動頁 的「元大卡好刷」信用卡優惠（2026/10/08–2026/12/31，指定通\n路單筆實付滿 168 元領券兌換 50 元儲值金，不含 Visa 金融卡，限量送完為止）\n\n重點：\n1.活動頁或是連結網址，領取優惠券\n2.iPASS MONEY 綁定元大信用卡交易\n3.選擇搭配活動的店家商家，每家店適用的條件不同，消費適用通路：摩斯漢堡/麥當勞/\n三商巧福/拿坡里...\nhttps://i.mopix.cc/mIOtgm.jpg\n『個人覺得麥當勞最方便！只限手機點餐/歡樂送2.0』\n\n4.消費適用金額：168元以上金額\n我是直接麥當勞手機點餐50+50+69，然後用環保杯會再退錢：）不過好像只退五塊XD還以\n為三杯然後退53...15塊，然後一個漢堡吃不完帶回家去。\nhttps://i.mopix.cc/YKYPia.jpg\nhttps://i.mopix.cc/Usop5U.jpg\n\n5.採用先領券後消費，50儲值金直接匯入\n交易成功後就會直接將五十塊的儲值金直接匯入帳戶內^^ 超快的沒幾秒鐘吧。\nhttps://i.mopix.cc/p8FJpH.jpg\n\n以上分享給大家，169元省錢回饋50元其實還滿多的，如果有元大信用卡的朋友，也許可\n以試試，省到錢心裡其實還挺開心的就是，一開始還花些時間研究不少做了點功課：）\n\n--",
+"title": "[情報] 「元大卡好刷 食在賺五十」iPASS MONEY",
+"ts": 1797956118
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1797964179.A.7D9.html": {
+"checked": 1797984320,
+"dead_push": false,
+"deals": [
+{
+"category": "飲料店",
+"code": "",
+"deal": "1或3個月免費試用",
+"end": "2026-12-31",
+"end_evidence": "該優惠方案到今年 12 月 31 日止",
+"link": "",
+"merchant": "Apple Music",
+"place": "",
+"regions": [
+"全台"
+],
+"start": "",
+"tag": "免費"
+},
+{
+"category": "飲料店",
+"code": "",
+"deal": "個人方案免費試用",
+"end": "2026-12-31",
+"end_evidence": "該優惠方案到今年 12 月 31 日止",
+"link": "",
+"merchant": "Spotify",
+"place": "",
+"regions": [
+"全台"
+],
+"start": "",
+"tag": "免費"
+}
+],
+"dropped": [],
+"links": [
+"https://i.urusai.cc/HXhcL.jpg",
+"https://i.urusai.cc/XwcES.jpg",
+"https://i.urusai.cc/cSe8G.jpg",
+"https://i.urusai.cc/QpszL.jpg",
+"https://i.urusai.cc/PxMRQ.jpeg"
+],
+"model": "free-ai",
+"raw": [
+{
+"category": "飲料店",
+"code": "",
+"deal": "1或3個月免費試用",
+"end": "2026-12-31",
+"end_evidence": "該優惠方案到今年 12 月 31 日止",
+"link": "",
+"merchant": "Apple Music",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "免費"
+},
+{
+"category": "飲料店",
+"code": "",
+"deal": "個人方案免費試用",
+"end": "2026-12-31",
+"end_evidence": "該優惠方案到今年 12 月 31 日止",
+"link": "",
+"merchant": "Spotify",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "免費"
+}
+],
+"text": "作者ageminis (melonhaochi)看板Lifeismoney標題[情報] Apple Music 1 或3個月免費、Spotify 2個時間Wed Dec 23 02:29:37 2026\n\nhttps://i.urusai.cc/HXhcL.jpg\n\nhttps://i.urusai.cc/XwcES.jpg\n\n這個我從 App 版看到的\n應該是適逢耶誕佳節的優惠\n\n不過不曉得是不是翻譯問題\n\n有點看不懂究竟免費試用 1 個月還是 3 個月\n然後”精選”也不曉得是不是要餵你特定音樂\n\nhttps://i.urusai.cc/cSe8G.jpg\n\n按下面的為你精選那一塊才會進入0元試用付款\n\n但就我個人過去退訂閱 Apple Music 後\n再度重新訂閱\n會發現之前自己建立的播放清單都清掉了\n不曉得目前的 Apple Music 是否還是用此策略\n會在意的要留意一下\n\n另外並沒有寫到該優惠到何時\n\nhttps://i.urusai.cc/QpszL.jpg\n\n平均 1個月 42 元\n比學生身份月付還便宜\n\n似乎不能在 app 版訂閱，\n要登入網頁版才能訂閱\n\n不過 Spotify Premium 個人方案\n要過去 24 個月未曾使用重新訂閱優惠\n才會有此優惠\n\n該優惠方案到今年 12 月 31 日止\n\n而若不想訂閱到期後被自動續訂而多收下一個月的錢\n記得剛訂閱（或有付費）完後就去按取消自動續訂\n\n======\n\nhttps://i.urusai.cc/PxMRQ.jpeg\n\n發現模糊貓貓！\n-----\nSent from JPTT on my iPhone\n\n--",
+"title": "[情報] Apple Music 1 或3個月免費、Spotify 2個",
+"ts": 1797964179
 }
 }

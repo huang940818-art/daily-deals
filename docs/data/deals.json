@@ -1,44 +1,25 @@
 {
- "updated": "2026-12-22T08:05+08:00",
- "count": 14,
+ "updated": "2026-12-23T08:05+08:00",
+ "count": 15,
  "deals": [
   {
-   "merchant": "星巴克",
-   "deal": "買兩杯大杯以上且口味一致，其中一杯招待",
-   "tag": "買一送一",
+   "merchant": "Coco都可",
+   "deal": "百香雙響砲第二杯0元",
+   "tag": "第二杯0元",
    "category": "飲料店",
    "start": "",
-   "end": "2026-12-22",
+   "end": "2026-12-23",
    "regions": [
     "全台"
    ],
    "place": "",
    "code": "",
    "link": "",
-   "id": "1797852472-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797852472.A.1C5.html",
+   "id": "1797923020-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797923020.A.36F.html",
    "source_name": "PTT 省錢板",
-   "source_title": "[情報] 星巴克 12/22買一送一",
-   "posted": 1797852472
-  },
-  {
-   "merchant": "全家",
-   "deal": "康康五",
-   "tag": "康康五",
-   "category": "超商",
-   "start": "2026-12-18",
-   "end": "2026-12-22",
-   "regions": [
-    "全台"
-   ],
-   "place": "",
-   "code": "",
-   "link": "",
-   "id": "1797470701-2",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797470701.A.E3B.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] 萊爾富限時/7-11超值/全家康康 12/16~22",
-   "posted": 1797470701
+   "source_title": "[情報] 12/23 Coco都可 百香雙響砲第二杯0元",
+   "posted": 1797923020
   },
   {
    "merchant": "全家",
@@ -153,6 +134,44 @@
    "source_name": "PTT 省錢板",
    "source_title": "[情報]IKEA 12/11-12/30  買200以上主餐送兒童餐",
    "posted": 1797032080
+  },
+  {
+   "merchant": "Apple Music",
+   "deal": "1或3個月免費試用",
+   "tag": "免費",
+   "category": "飲料店",
+   "start": "",
+   "end": "2026-12-31",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1797964179-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797964179.A.7D9.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] Apple Music 1 或3個月免費、Spotify 2個",
+   "posted": 1797964179
+  },
+  {
+   "merchant": "Spotify",
+   "deal": "個人方案免費試用",
+   "tag": "免費",
+   "category": "飲料店",
+   "start": "",
+   "end": "2026-12-31",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1797964179-1",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797964179.A.7D9.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] Apple Music 1 或3個月免費、Spotify 2個",
+   "posted": 1797964179
   },
   {
    "merchant": "熊貓foodpanda",
