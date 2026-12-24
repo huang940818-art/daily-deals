@@ -1,26 +1,7 @@
 {
- "updated": "2026-12-23T08:05+08:00",
- "count": 15,
+ "updated": "2026-12-24T08:13+08:00",
+ "count": 16,
  "deals": [
-  {
-   "merchant": "Coco都可",
-   "deal": "百香雙響砲第二杯0元",
-   "tag": "第二杯0元",
-   "category": "飲料店",
-   "start": "",
-   "end": "2026-12-23",
-   "regions": [
-    "全台"
-   ],
-   "place": "",
-   "code": "",
-   "link": "",
-   "id": "1797923020-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797923020.A.36F.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] 12/23 Coco都可 百香雙響砲第二杯0元",
-   "posted": 1797923020
-  },
   {
    "merchant": "全家",
    "deal": "扣款10元兌換50元禮物卡",
@@ -117,6 +98,25 @@
    "posted": 1797610211
   },
   {
+   "merchant": "PCHOME",
+   "deal": "感謝禮150P幣",
+   "tag": "150P",
+   "category": "網購",
+   "start": "",
+   "end": "2026-12-30",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1797986764-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797986764.A.DCA.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] PCHOME 150P",
+   "posted": 1797986764
+  },
+  {
    "merchant": "IKEA",
    "deal": "買200以上主餐送兒童餐",
    "tag": "免費",
@@ -191,6 +191,25 @@
    "source_name": "PTT 省錢板",
    "source_title": "[情報] 熊貓pro專屬 吉野家牛丼免費招待",
    "posted": 1797396126
+  },
+  {
+   "merchant": "7-11",
+   "deal": "包裹安心取會員贈5元購物抵用券",
+   "tag": "贈5元",
+   "category": "超商",
+   "start": "",
+   "end": "2026-12-31",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1797991877-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797991877.A.BD3.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 12/23-12/29 7-11包裹安心取 會員贈5元購物抵用券",
+   "posted": 1797991877
   },
   {
    "merchant": "JCB悠遊聯名卡",
