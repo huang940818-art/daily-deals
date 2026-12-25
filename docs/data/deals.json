@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T08:13+08:00",
- "count": 16,
+ "updated": "2026-12-25T08:05+08:00",
+ "count": 20,
  "deals": [
   {
    "merchant": "全家",
@@ -22,6 +22,25 @@
    "posted": 1796964122
   },
   {
+   "merchant": "蝦皮",
+   "deal": "12/25加碼領5蝦幣，每人都有，VIP另有10蝦幣",
+   "tag": "5蝦幣",
+   "category": "網購",
+   "start": "",
+   "end": "2026-12-25",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1798128954-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798128954.A.972.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 蝦皮12/25加碼領5蝦幣",
+   "posted": 1798128954
+  },
+  {
    "merchant": "GoShare",
    "deal": "騎乘金25倍",
    "tag": "25倍",
@@ -39,6 +58,25 @@
    "source_name": "PTT 省錢板",
    "source_title": "[情報] GoShare 騎乘金 25x1",
    "posted": 1796984861
+  },
+  {
+   "merchant": "中油咖啡",
+   "deal": "美式、拿鐵、茶飲第2杯半價（限同價位）",
+   "tag": "第2杯半價",
+   "category": "飲料店",
+   "start": "",
+   "end": "2026-12-26",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1798096991-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798096991.A.A1F.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 中油咖啡 第二杯5折 12/24-26",
+   "posted": 1798096991
   },
   {
    "merchant": "福勝亭",
@@ -136,6 +174,25 @@
    "posted": 1797032080
   },
   {
+   "merchant": "全聯",
+   "deal": "PARTY地瓜餅乾買1送1",
+   "tag": "買1送1",
+   "category": "量販百貨",
+   "start": "",
+   "end": "2026-12-30",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1798105225-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798105225.A.571.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 全聯PARTY地瓜餅乾買1送1~12/30",
+   "posted": 1798105225
+  },
+  {
    "merchant": "Apple Music",
    "deal": "1或3個月免費試用",
    "tag": "免費",
@@ -229,6 +286,25 @@
    "source_name": "PTT 省錢板",
    "source_title": "[情報] 12月第三輪JCB悠遊聯名卡自動加值10%回饋",
    "posted": 1797817377
+  },
+  {
+   "merchant": "國泰",
+   "deal": "Uber One免費會員2個月",
+   "tag": "免費",
+   "category": "生活旅遊",
+   "start": "",
+   "end": "2026-12-31",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "https://reurl.cc/ny5gk8",
+   "id": "1798113452-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798113452.A.3B0.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 國泰-uber one免費會員2個月",
+   "posted": 1798113452
   },
   {
    "merchant": "故宮南院",
