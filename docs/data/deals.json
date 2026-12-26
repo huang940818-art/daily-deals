@@ -1,64 +1,7 @@
 {
- "updated": "2026-12-25T08:05+08:00",
- "count": 20,
+ "updated": "2026-12-26T08:05+08:00",
+ "count": 19,
  "deals": [
-  {
-   "merchant": "全家",
-   "deal": "扣款10元兌換50元禮物卡",
-   "tag": "10元變50元",
-   "category": "超商",
-   "start": "",
-   "end": "2026-12-25",
-   "regions": [
-    "全台"
-   ],
-   "place": "",
-   "code": "",
-   "link": "https://tsbk.tw/9xxq7v",
-   "id": "1796964122-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1796964122.A.EEB.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] 台新卡【10元變50元】<分眾>",
-   "posted": 1796964122
-  },
-  {
-   "merchant": "蝦皮",
-   "deal": "12/25加碼領5蝦幣，每人都有，VIP另有10蝦幣",
-   "tag": "5蝦幣",
-   "category": "網購",
-   "start": "",
-   "end": "2026-12-25",
-   "regions": [
-    "全台"
-   ],
-   "place": "",
-   "code": "",
-   "link": "",
-   "id": "1798128954-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798128954.A.972.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] 蝦皮12/25加碼領5蝦幣",
-   "posted": 1798128954
-  },
-  {
-   "merchant": "GoShare",
-   "deal": "騎乘金25倍",
-   "tag": "25倍",
-   "category": "生活旅遊",
-   "start": "",
-   "end": "2026-12-25",
-   "regions": [
-    "全台"
-   ],
-   "place": "",
-   "code": "",
-   "link": "",
-   "id": "1796984861-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1796984861.A.D3B.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] GoShare 騎乘金 25x1",
-   "posted": 1796984861
-  },
   {
    "merchant": "中油咖啡",
    "deal": "美式、拿鐵、茶飲第2杯半價（限同價位）",
@@ -77,6 +20,25 @@
    "source_name": "PTT 省錢板",
    "source_title": "[情報] 中油咖啡 第二杯5折 12/24-26",
    "posted": 1798096991
+  },
+  {
+   "merchant": "肉多多",
+   "deal": "前70組299套餐買一送一",
+   "tag": "買一送一",
+   "category": "餐廳",
+   "start": "",
+   "end": "2026-12-26",
+   "regions": [
+    "南部"
+   ],
+   "place": "嘉義",
+   "code": "",
+   "link": "",
+   "id": "1798198328-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798198328.A.DE9.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 嘉義 肉多多12/26買一送一",
+   "posted": 1798198328
   },
   {
    "merchant": "福勝亭",
@@ -381,6 +343,25 @@
    "source_name": "PTT 省錢板",
    "source_title": "[情報] 蝦皮直營 GTA6 1720元",
    "posted": 1797054332
+  },
+  {
+   "merchant": "郭哲榮",
+   "deal": "1萬份雞排加珍奶",
+   "tag": "免費",
+   "category": "餐廳",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "regions": [
+    "北部"
+   ],
+   "place": "台北市忠孝東路四段、延吉街一帶",
+   "code": "",
+   "link": "https://inews.setn.com/news/1961561",
+   "id": "1798187690-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798187690.A.D46.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 1/22 1萬份雞排加珍奶 台北市忠孝東路 延吉街一帶",
+   "posted": 1798187690
   }
  ]
 }
