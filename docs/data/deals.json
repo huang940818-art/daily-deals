@@ -1,45 +1,7 @@
 {
- "updated": "2026-12-26T08:05+08:00",
- "count": 19,
+ "updated": "2026-12-27T08:05+08:00",
+ "count": 18,
  "deals": [
-  {
-   "merchant": "中油咖啡",
-   "deal": "美式、拿鐵、茶飲第2杯半價（限同價位）",
-   "tag": "第2杯半價",
-   "category": "飲料店",
-   "start": "",
-   "end": "2026-12-26",
-   "regions": [
-    "全台"
-   ],
-   "place": "",
-   "code": "",
-   "link": "",
-   "id": "1798096991-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798096991.A.A1F.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] 中油咖啡 第二杯5折 12/24-26",
-   "posted": 1798096991
-  },
-  {
-   "merchant": "肉多多",
-   "deal": "前70組299套餐買一送一",
-   "tag": "買一送一",
-   "category": "餐廳",
-   "start": "",
-   "end": "2026-12-26",
-   "regions": [
-    "南部"
-   ],
-   "place": "嘉義",
-   "code": "",
-   "link": "",
-   "id": "1798198328-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798198328.A.DE9.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] 嘉義 肉多多12/26買一送一",
-   "posted": 1798198328
-  },
   {
    "merchant": "福勝亭",
    "deal": "買定食送定食，雙人套餐360元",
@@ -58,6 +20,25 @@
    "source_name": "PTT 省錢板",
    "source_title": "[情報] 福勝亭截圖優惠360元",
    "posted": 1797424320
+  },
+  {
+   "merchant": "全家",
+   "deal": "領200折20券",
+   "tag": "200折",
+   "category": "超商",
+   "start": "",
+   "end": "2026-12-27",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "https://msg.family.com.tw/ZM/Xma80",
+   "id": "1798252575-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798252575.A.871.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 全家APP 領200折20券~12/27",
+   "posted": 1798252575
   },
   {
    "merchant": "Hami Pay",
