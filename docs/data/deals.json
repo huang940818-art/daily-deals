@@ -1,83 +1,7 @@
 {
- "updated": "2026-12-27T08:05+08:00",
- "count": 18,
+ "updated": "2026-12-28T08:05+08:00",
+ "count": 15,
  "deals": [
-  {
-   "merchant": "福勝亭",
-   "deal": "買定食送定食，雙人套餐360元",
-   "tag": "買一送一",
-   "category": "餐廳",
-   "start": "",
-   "end": "2026-12-27",
-   "regions": [
-    "全台"
-   ],
-   "place": "",
-   "code": "",
-   "link": "",
-   "id": "1797424320-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797424320.A.45B.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] 福勝亭截圖優惠360元",
-   "posted": 1797424320
-  },
-  {
-   "merchant": "全家",
-   "deal": "領200折20券",
-   "tag": "200折",
-   "category": "超商",
-   "start": "",
-   "end": "2026-12-27",
-   "regions": [
-    "全台"
-   ],
-   "place": "",
-   "code": "",
-   "link": "https://msg.family.com.tw/ZM/Xma80",
-   "id": "1798252575-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798252575.A.871.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] 全家APP 領200折20券~12/27",
-   "posted": 1798252575
-  },
-  {
-   "merchant": "Hami Pay",
-   "deal": "打卡領20點，1點抵1元",
-   "tag": "免費",
-   "category": "生活旅遊",
-   "start": "",
-   "end": "2026-12-27",
-   "regions": [
-    "北部"
-   ],
-   "place": "板橋",
-   "code": "",
-   "link": "https://hamipay.cht.com.tw/event/2026Q4/map/index.html",
-   "id": "1796958219-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1796958219.A.B67.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] 板橋耶誕城免費20點 Hami Point",
-   "posted": 1796958219
-  },
-  {
-   "merchant": "壽山動物園",
-   "deal": "穿著老虎造型服裝或配戴老虎相關配件免費入園",
-   "tag": "免費",
-   "category": "生活旅遊",
-   "start": "",
-   "end": "2026-12-27",
-   "regions": [
-    "南部"
-   ],
-   "place": "高雄",
-   "code": "",
-   "link": "",
-   "id": "1797610211-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797610211.A.895.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] 壽山動物園 扮老虎免費入園",
-   "posted": 1797610211
-  },
   {
    "merchant": "PCHOME",
    "deal": "感謝禮150P幣",
@@ -191,6 +115,25 @@
    "source_name": "PTT 省錢板",
    "source_title": "[情報] 熊貓pro專屬 吉野家牛丼免費招待",
    "posted": 1797396126
+  },
+  {
+   "merchant": "必勝客",
+   "deal": "兌換隨饗券送百事可樂1.25L",
+   "tag": "買一送一",
+   "category": "餐廳",
+   "start": "",
+   "end": "2026-12-31",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1798354876-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798354876.A.800.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 必勝客兌換隨饗券送百事可樂1.25L",
+   "posted": 1798354876
   },
   {
    "merchant": "7-11",
