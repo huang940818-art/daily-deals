@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-28T08:05+08:00",
- "count": 15,
+ "updated": "2026-12-29T08:05+08:00",
+ "count": 19,
  "deals": [
+  {
+   "merchant": "肯德基",
+   "deal": "末日漢堡買一送一",
+   "tag": "買一送一",
+   "category": "餐廳",
+   "start": "",
+   "end": "2026-12-30",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1798442511-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798442511.A.0E2.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 肯德基：末日漢堡買一送一",
+   "posted": 1798442511
+  },
   {
    "merchant": "PCHOME",
    "deal": "感謝禮150P幣",
@@ -155,6 +174,25 @@
    "posted": 1797991877
   },
   {
+   "merchant": "line禮物",
+   "deal": "送好友活動指定商品滿32元折15元",
+   "tag": "折$15",
+   "category": "網購",
+   "start": "",
+   "end": "2026-12-31",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1798478256-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798478256.A.EBE.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] line禮物 32折15（限送好友）",
+   "posted": 1798478256
+  },
+  {
    "merchant": "JCB悠遊聯名卡",
    "deal": "自動加值10%現金回饋",
    "tag": "回饋10%",
@@ -269,6 +307,27 @@
    "posted": 1797054332
   },
   {
+   "merchant": "爭鮮",
+   "deal": "第8份起通通半價",
+   "tag": "半價",
+   "category": "餐廳",
+   "start": "",
+   "end": "2027-01-14",
+   "regions": [
+    "北部",
+    "中部",
+    "南部"
+   ],
+   "place": "",
+   "code": "",
+   "link": "https://www.facebook.com/photo/?fbid=1653017750194998",
+   "id": "1798465169-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798465169.A.4DA.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 爭鮮 豪邁吃飽飽！第8份起通通半價！",
+   "posted": 1798465169
+  },
+  {
    "merchant": "郭哲榮",
    "deal": "1萬份雞排加珍奶",
    "tag": "免費",
@@ -286,6 +345,25 @@
    "source_name": "PTT 省錢板",
    "source_title": "[情報] 1/22 1萬份雞排加珍奶 台北市忠孝東路 延吉街一帶",
    "posted": 1798187690
+  },
+  {
+   "merchant": "讀墨",
+   "deal": "首日全套$149，套書77折",
+   "tag": "77折",
+   "category": "網購",
+   "start": "",
+   "end": "2027-01-31",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "https://readmoo.com/book/210518571000101?srsltid=AY6E960rPGuGkQKwCgWXsI7DdV3dTskdF22EArXOnEHCwbiBC9O3Tfho",
+   "id": "1798475527-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798475527.A.61B.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 讀墨 魔戒全集(全新修訂版)$149",
+   "posted": 1798475527
   }
  ]
 }
