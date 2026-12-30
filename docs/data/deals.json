@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T08:05+08:00",
- "count": 19,
+ "updated": "2026-12-30T08:05+08:00",
+ "count": 21,
  "deals": [
   {
    "merchant": "肯德基",
@@ -153,6 +153,44 @@
    "source_name": "PTT 省錢板",
    "source_title": "[情報] 必勝客兌換隨饗券送百事可樂1.25L",
    "posted": 1798354876
+  },
+  {
+   "merchant": "涮乃葉 （涮之華）",
+   "deal": "每餐期前20組成人價半價",
+   "tag": "半價",
+   "category": "餐廳",
+   "start": "",
+   "end": "2026-12-31",
+   "regions": [
+    "北部"
+   ],
+   "place": "台北國泰建北店",
+   "code": "",
+   "link": "https://www.facebook.com/share/p/1G1cEgTfL2/?mibextid=wwXIfr",
+   "id": "1798534397-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798534397.A.2A5.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 涮乃葉 （涮之華）台北國泰建北店開",
+   "posted": 1798534397
+  },
+  {
+   "merchant": "涮乃葉 （涮之華）",
+   "deal": "每餐期前21-40組贈送特選美國和牛一盒",
+   "tag": "免費",
+   "category": "餐廳",
+   "start": "",
+   "end": "2026-12-31",
+   "regions": [
+    "北部"
+   ],
+   "place": "台北國泰建北店",
+   "code": "",
+   "link": "https://www.facebook.com/share/p/1G1cEgTfL2/?mibextid=wwXIfr",
+   "id": "1798534397-1",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798534397.A.2A5.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] 涮乃葉 （涮之華）台北國泰建北店開",
+   "posted": 1798534397
   },
   {
    "merchant": "7-11",
