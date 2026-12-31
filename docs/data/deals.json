@@ -1,45 +1,7 @@
 {
- "updated": "2026-12-31T08:07+08:00",
+ "updated": "2026-12-31T20:50+08:00",
  "count": 17,
  "deals": [
-  {
-   "merchant": "Apple Music",
-   "deal": "1或3個月免費試用",
-   "tag": "免費",
-   "category": "飲料店",
-   "start": "",
-   "end": "2026-12-31",
-   "regions": [
-    "全台"
-   ],
-   "place": "",
-   "code": "",
-   "link": "",
-   "id": "1797964179-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797964179.A.7D9.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] Apple Music 1 或3個月免費、Spotify 2個",
-   "posted": 1797964179
-  },
-  {
-   "merchant": "Spotify",
-   "deal": "個人方案免費試用",
-   "tag": "免費",
-   "category": "飲料店",
-   "start": "",
-   "end": "2026-12-31",
-   "regions": [
-    "全台"
-   ],
-   "place": "",
-   "code": "",
-   "link": "",
-   "id": "1797964179-1",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797964179.A.7D9.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] Apple Music 1 或3個月免費、Spotify 2個",
-   "posted": 1797964179
-  },
   {
    "merchant": "熊貓foodpanda",
    "deal": "輸入優惠碼享指定專區品項 $0 元",
@@ -172,6 +134,44 @@
    "source_name": "PTT 省錢板",
    "source_title": "[情報] 12月第三輪JCB悠遊聯名卡自動加值10%回饋",
    "posted": 1797817377
+  },
+  {
+   "merchant": "Apple Music",
+   "deal": "1或3個月免費試用",
+   "tag": "免費",
+   "category": "生活旅遊",
+   "start": "",
+   "end": "2026-12-31",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1797964179-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797964179.A.7D9.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] Apple Music 1 或3個月免費、Spotify 2個",
+   "posted": 1797964179
+  },
+  {
+   "merchant": "Spotify",
+   "deal": "個人方案免費試用",
+   "tag": "免費",
+   "category": "生活旅遊",
+   "start": "",
+   "end": "2026-12-31",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1797964179-1",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797964179.A.7D9.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] Apple Music 1 或3個月免費、Spotify 2個",
+   "posted": 1797964179
   },
   {
    "merchant": "國泰",
