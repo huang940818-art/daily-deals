@@ -4335,5 +4335,221 @@
 "text": "作者waitsomeone (伊諾森提雅)看板Lifeismoney標題[情報] 淘寶部分家具免運費時間Tue Dec 29 18:36:51 2026\n\nQ:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)\nA:無報酬\n\n這次換淘寶搞家具免運了\n淘寶直郵是海快\n\n部分商家有配合官方直郵免運\n目前也有尊榮包稅免費的活動\n\n保友，黑白調，西昊，永藝沒有免運\n聯優，ENOVA，沃時，歌德利有免運\n\n免運的桌子大多是家具類\n其他家具沒研究，請有興趣的人自行尋找\n\n-----\nSent from JPTT on my Samsung SM-S9180.\n\n--",
 "title": "[情報] 淘寶部分家具免運費",
 "ts": 1798540613
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1798598180.A.3D1.html": {
+"checked": 1798675512,
+"dead_push": false,
+"deals": [],
+"dropped": [],
+"links": [
+"https://i.mopix.cc/X8pNI4.jpg"
+],
+"model": "free-ai",
+"raw": [],
+"text": "作者wantfree999 (大叔)看板Lifeismoney標題[情報] 酷澎酪梨油時間Wed Dec 30 10:36:18 2026\n怎麼國外的酪梨油可以這麼便宜\n台灣動輒好幾百塊\n\n煮菜者的福音，拌沙拉也很棒\n\nhttps://i.mopix.cc/X8pNI4.jpg\n\n--",
+"title": "[情報] 酷澎酪梨油",
+"ts": 1798598180
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1798611406.A.65E.html": {
+"checked": 1798675511,
+"dead_push": false,
+"deals": [],
+"dropped": [
+"沒有截止日"
+],
+"links": [
+"https://i.mopix.cc/XFlLoI.jpg"
+],
+"model": "free-ai",
+"raw": [
+{
+"category": "飲料店（手搖飲、咖啡連鎖）",
+"code": "",
+"deal": "點大杯飲料送1點心",
+"end": "",
+"end_evidence": "",
+"link": "",
+"merchant": "星巴克",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "買一送一"
+}
+],
+"text": "作者dong08111 (雞蛋豆腐人間美味)看板Lifeismoney標題[情報] 星巴克買大杯飲料贈點心（分眾）時間Wed Dec 30 14:16:44 2026\nQ:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)\nA:無關係\n\nhttps://i.mopix.cc/XFlLoI.jpg\n\n分眾活動\n點大杯飲料送1點心\n棒棒糖/可麗露/海鹽奶油卷捲\n看起來是不適用折價活動\n剛好要買的話加減吃\n\n--",
+"title": "[情報] 星巴克買大杯飲料贈點心（分眾）",
+"ts": 1798611406
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1798614935.A.D8E.html": {
+"checked": 1798675514,
+"dead_push": false,
+"deals": [],
+"dropped": [
+"沒有截止日"
+],
+"links": [],
+"model": "free-ai",
+"raw": [
+{
+"category": "生活旅遊",
+"code": "",
+"deal": "卷又出現了，可至各大票券網站購買",
+"end": "",
+"end_evidence": "",
+"link": "",
+"merchant": "Taiwan pass",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": ""
+}
+],
+"text": "作者yht2 (III)看板Lifeismoney標題[情報] Taiwan pass又放單了時間Wed Dec 30 15:15:33 2026\n剛才看到Taiwan pass的卷又出現了\n有需要的可以到各大票券網站購買\nKKday目前有看到,其他人有看到便宜的再來回報囉\n\n--",
+"title": "[情報] Taiwan pass又放單了",
+"ts": 1798614935
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1798621518.A.3F8.html": {
+"checked": 1798675674,
+"dead_push": false,
+"deals": [],
+"dropped": [
+"沒有截止日",
+"沒有截止日",
+"沒有截止日",
+"沒有截止日"
+],
+"links": [],
+"model": "free-ai",
+"raw": [
+{
+"category": "餐廳",
+"code": "SEW01,PLW02,MTW03,MTW05,LSW07,LSW09,T8W01,T8W02,T8W03,T8W04,T8W05",
+"deal": "APP輸入活動代碼領券，消費符合指定門檻享好禮",
+"end": "",
+"end_evidence": "",
+"link": "",
+"merchant": "爭鮮餐飲集團",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": ""
+},
+{
+"category": "餐廳",
+"code": "",
+"deal": "加入喜魚會員，享主餐9折",
+"end": "",
+"end_evidence": "",
+"link": "",
+"merchant": "喜魚小酸菜魚",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "9折"
+},
+{
+"category": "餐廳",
+"code": "27333,27334",
+"deal": "APP輸入優惠代碼即可優惠訂餐",
+"end": "",
+"end_evidence": "",
+"link": "",
+"merchant": "肯德基",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": ""
+},
+{
+"category": "餐廳",
+"code": "16584,16585",
+"deal": "APP輸入優惠代碼即可優惠訂餐",
+"end": "",
+"end_evidence": "",
+"link": "",
+"merchant": "必勝客",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": ""
+}
+],
+"text": "作者annazoo (安娜動物園)看板Lifeismoney標題[情報] 8大餐飲品牌優惠代碼(爭鮮定食8肯德基..)時間Wed Dec 30 17:05:16 2026\nQ:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)\nA:否\n\n爭鮮餐飲集團\n爭鮮TW APP輸入活動代碼領券，消費符合指定門檻享好禮\n\n【爭鮮迴轉壽司】\n鮮魚味噌湯1份 SEW01\n\n【爭鮮PLUS】\n鮮魚味噌湯1份 PLW02\n\n【MAGiC TOUCH 点爭鮮】\n柚醋凍花枝1份 MTW03\n巨無霸大蝦1份 MTW05\n\n【MAGiC TOUCH 樂敘】\n秘傳醬燒牛舌1份 LSW07\n霸王黃金炸蝦1份 LSW09\n\n【定食8】\n花蛤味噌湯1份 T8W01\n風味奶茶1杯 T8W02\n50元抵用券 T8W03\n黃金脆薯1份 T8W04\n海老綜合天婦羅1份 T8W05\n\n□ 喜魚小酸菜魚\n點選「馬上領9折券」，加入喜魚會員，享主餐9折！\n\n□ 肯德基＆必勝客\nPK雙饗卡 APP輸入優惠代碼即可優惠訂餐\n\n【肯德基】\n聖誕新春滿意點 27333\n半半炸雞迎曙光 27334\n\n【必勝客】\n聖誕新年自由配 16584\n開運神氣買一送五 16585\n\n各品牌優惠之消費門檻、實際使用效期、適用門市及其他使用限制，依各品牌券面說明為\n準。\n\n--",
+"title": "[情報] 8大餐飲品牌優惠代碼(爭鮮定食8肯德基..)",
+"ts": 1798621518
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1798626114.A.556.html": {
+"checked": 1798675518,
+"dead_push": false,
+"deals": [],
+"dropped": [
+"證據裡看不出日期：效期14天"
+],
+"links": [],
+"model": "free-ai",
+"raw": [
+{
+"category": "生活旅遊",
+"code": "",
+"deal": "25元騎乘金",
+"end": "2027-01-13",
+"end_evidence": "效期14天",
+"link": "",
+"merchant": "Go share",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "25元"
+}
+],
+"text": "作者tai740422 (人家)看板Lifeismoney標題[情報] Go share25元騎乘金時間Wed Dec 30 18:21:52 2026\n【2027新年快樂】\n\n25元騎乘金x1，效期14天。\n\n--",
+"title": "[情報] Go share25元騎乘金",
+"ts": 1798626114
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1798627784.A.CFD.html": {
+"checked": 1798675521,
+"dead_push": false,
+"deals": [],
+"dropped": [
+"證據裡看不出日期：只有購買後32天"
+],
+"links": [
+"https://i.verb.tw/B5WkwA5s.jpg"
+],
+"model": "free-ai",
+"raw": [
+{
+"category": "餐廳",
+"code": "",
+"deal": "豬肉滿福堡1+1",
+"end": "2027-02-01",
+"end_evidence": "只有購買後32天",
+"link": "",
+"merchant": "麥當勞",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "1+1"
+}
+],
+"text": "作者cityman9999 (ayu)看板Lifeismoney標題[情報] line禮物麥當勞豬肉滿福堡1+1時間Wed Dec 30 18:49:42 2026\nhttps://i.verb.tw/B5WkwA5s.jpg\n豬肉滿福堡1+1,用完一張才會出現另一張，送禮自用兩相宜。\n使用期限有點短，只有購買後32天，有需要再購買吧～\n\n--",
+"title": "[情報] line禮物麥當勞豬肉滿福堡1+1",
+"ts": 1798627784
 }
 }
