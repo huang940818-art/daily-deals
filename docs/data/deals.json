@@ -1,26 +1,7 @@
 {
- "updated": "2027-01-01T08:05+08:00",
+ "updated": "2027-01-02T08:05+08:00",
  "count": 9,
  "deals": [
-  {
-   "merchant": "故宮南院",
-   "deal": "免費參觀",
-   "tag": "免費",
-   "category": "生活旅遊",
-   "start": "",
-   "end": "2027-01-01",
-   "regions": [
-    "南部"
-   ],
-   "place": "故宮南院",
-   "code": "",
-   "link": "https://www.facebook.com/npmsouth",
-   "id": "1797365776-0",
-   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1797365776.A.889.html",
-   "source_name": "PTT 省錢板",
-   "source_title": "[情報] 故宮南院 12/28 116/0101 免費參觀",
-   "posted": 1797365776
-  },
   {
    "merchant": "全家",
    "deal": "Fami!ce霜淇林2支$55",
@@ -64,7 +45,7 @@
    "deal": "指定會員禮專屬 100P 購物金",
    "tag": "100P",
    "category": "網購",
-   "start": "2027-01-01",
+   "start": "",
    "end": "2027-01-07",
    "regions": [
     "全台"
@@ -75,7 +56,7 @@
    "id": "1798717957-0",
    "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798717957.A.501.html",
    "source_name": "PTT 省錢板",
-   "source_title": "[情報] PChome 100P",
+   "source_title": "[情報] PChome 100P 分眾",
    "posted": 1798717957
   },
   {
@@ -136,6 +117,25 @@
    "source_name": "PTT 省錢板",
    "source_title": "[情報] 1/22 1萬份雞排加珍奶 台北市忠孝東路 延吉街一帶",
    "posted": 1798187690
+  },
+  {
+   "merchant": "Uber Eats",
+   "deal": "1月週三自取五折",
+   "tag": "五折",
+   "category": "餐廳",
+   "start": "2027-01-06",
+   "end": "2027-01-28",
+   "regions": [
+    "全台"
+   ],
+   "place": "",
+   "code": "",
+   "link": "",
+   "id": "1798796605-0",
+   "source": "https://www.ptt.cc/bbs/Lifeismoney/M.1798796605.A.43A.html",
+   "source_name": "PTT 省錢板",
+   "source_title": "[情報] Uber Eats 1月週三自取五折",
+   "posted": 1798796605
   },
   {
    "merchant": "讀墨",

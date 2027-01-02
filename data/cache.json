@@ -4767,7 +4767,7 @@
 "ts": 1798699363
 },
 "https://www.ptt.cc/bbs/Lifeismoney/M.1798717957.A.501.html": {
-"checked": 1798761922,
+"checked": 1798848310,
 "dead_push": false,
 "deals": [
 {
@@ -4782,7 +4782,7 @@
 "regions": [
 "全台"
 ],
-"start": "2027-01-01",
+"start": "",
 "tag": "100P"
 }
 ],
@@ -4804,12 +4804,12 @@
 "region": [
 "全台"
 ],
-"start": "2027-01-01",
+"start": "",
 "tag": "100P"
 }
 ],
-"text": "作者KakeiTai ()看板Lifeismoney標題[情報] PChome 100P時間Thu Dec 31 19:52:35 2026\n名稱：【迎新禮遇】指定會員禮專屬 100P 購物金\n期限 2027/01/01~2027/01/07\nhttps://i.webyore.com/xkKYF.webp\n感謝新年禮物！\n\n--",
-"title": "[情報] PChome 100P",
+"text": "作者KakeiTai ()看板Lifeismoney標題[情報] PChome 100P 分眾時間Thu Dec 31 19:52:35 2026\n名稱：【迎新禮遇】指定會員禮專屬 100P 購物金\n期限 2027/01/01~2027/01/07\nhttps://i.webyore.com/xkKYF.webp\n感謝新年禮物！\n\n--",
+"title": "[情報] PChome 100P 分眾",
 "ts": 1798717957
 },
 "https://www.ptt.cc/bbs/Lifeismoney/M.1798731503.A.410.html": {
@@ -4889,5 +4889,191 @@
 "text": "作者seiten137 (從別後)看板Lifeismoney標題[情報] MOMO 9元電子書 一切都會好轉的：查理的時間Fri Jan  1 04:47:35 2027\nMOMO9元電子書\n一切都會好轉的：查理的百歲人生教會我的事\nhttps://i.verb.tw/beLUG1wT.jpg\n\n附上連結\nhttps://momo.dm/rq3Jy2\n折價卷列直接領取 折後9元\n搭配點數折抵可得一元發票\n\n--\n你知道雪為什麼是白色的嗎？\n                   那是因為\n                     它早已經忘記了自己曾經的顏色\n\n--",
 "title": "[情報] MOMO 9元電子書 一切都會好轉的：查理的",
 "ts": 1798750058
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1798770401.A.E26.html": {
+"checked": 1798848309,
+"dead_push": false,
+"deals": [],
+"dropped": [],
+"links": [
+"https://i.ibb.co/PZZ2LZP7/1.jpg"
+],
+"model": "free-ai",
+"raw": [],
+"text": "作者samwang7027 (o土豆)看板Lifeismoney標題[情報] line禮物 12-8新年小確幸時間Fri Jan  1 10:26:39 2027\nhttps://i.ibb.co/PZZ2LZP7/1.jpg\n\n直接在最上面 \n\n新年應該不會搞什麼分眾吧\n\n去看看吧 又是僅送好友！！注意\n-----\nSent from MeowPtt on my V2507A\n\n--",
+"title": "[情報] line禮物 12-8新年小確幸",
+"ts": 1798770401
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1798772693.A.870.html": {
+"checked": 1798848311,
+"dead_push": true,
+"deals": [],
+"dropped": [
+"證據裡看不出日期：昨天也有一包35點紅包，現在看已80幾%"
+],
+"links": [
+"https://i.verb.tw/R6EAzgfY.jpg"
+],
+"model": "free-ai",
+"raw": [
+{
+"category": "網購",
+"code": "",
+"deal": "滿35元回饋35點",
+"end": "2027-01-01",
+"end_evidence": "昨天也有一包35點紅包，現在看已80幾%",
+"link": "https://i.verb.tw/R6EAzgfY.jpg",
+"merchant": "LINE購物",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "滿35送35"
+}
+],
+"text": "作者cityman9999 (ayu)看板Lifeismoney標題[情報] line購物35元紅包時間Fri Jan  1 11:04:51 2027\nhttps://i.verb.tw/R6EAzgfY.jpg\n\nLINE購物35元紅包又來了，滿35元回饋35點，昨天也有一包35點紅包，現在看已80幾%，要\n買要快。\n\n--",
+"title": "[情報] line購物35元紅包",
+"ts": 1798772693
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1798785708.A.A85.html": {
+"checked": 1798848314,
+"dead_push": false,
+"deals": [],
+"dropped": [
+"沒有截止日",
+"沒有截止日"
+],
+"links": [
+"https://tw.sugisugi-store.com/"
+],
+"model": "free-ai",
+"raw": [
+{
+"category": "網購",
+"code": "ST500",
+"deal": "Line好友省500日圓",
+"end": "",
+"end_evidence": "",
+"link": "https://tw.sugisugi-store.com/",
+"merchant": "關西美妝sugi",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "省500日圓"
+},
+{
+"category": "網購",
+"code": "sugi488",
+"deal": "Line好友省488",
+"end": "",
+"end_evidence": "",
+"link": "https://tw.sugisugi-store.com/",
+"merchant": "關西美妝sugi",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "省488"
+}
+],
+"text": "作者kprc (kprc)看板Lifeismoney標題[情報] 關西美妝sugi的Line好友-500jpy時間Fri Jan  1 14:41:45 2027\n\n關西美妝最好用的是達某金額就免運\nhttps://tw.sugisugi-store.com/\n今天line好友省500日圓\nST500\n或省488\nsugi488\n\n目前應該只有這家免運？\n還是有其他家？\n每週四五好像都有488折價券\n\n--",
+"title": "[情報] 關西美妝sugi的Line好友-500jpy",
+"ts": 1798785708
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1798789491.A.A6C.html": {
+"checked": 1798848312,
+"dead_push": false,
+"deals": [],
+"dropped": [
+"沒有截止日"
+],
+"links": [
+"https://i.meee.com.tw/Is7rhCP.jpg"
+],
+"model": "free-ai",
+"raw": [
+{
+"category": "網購",
+"code": "",
+"deal": "20張500元商品卡，售價8526元",
+"end": "",
+"end_evidence": "",
+"link": "https://i.meee.com.tw/Is7rhCP.jpg",
+"merchant": "蝦皮",
+"place": "",
+"region": [
+"全台"
+],
+"start": "",
+"tag": "85折"
+}
+],
+"text": "作者chiu (><>)看板Lifeismoney標題[情報] 蝦皮7-11商品卡時間Fri Jan  1 15:44:48 2027\nQ:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)\nA:否\n\nhttps://i.meee.com.tw/Is7rhCP.jpg\n\n20張500元，面額一萬元，售價8526元  (每個人帳號點到的價錢可能不一定一樣)\n\n所以蝦皮還有賺，到底跟7-11買到多少折數的價錢，\n\n真的叫靠薄利多銷了，靠量大賺回來。\n\n等於說7-11的85折價也差不多等於全聯價了，\n\n如果i珍時族群，65折再85折，可以吃到55折的效果。\n\n--",
+"title": "[情報] 蝦皮7-11商品卡",
+"ts": 1798789491
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1798789921.A.09D.html": {
+"checked": 1798848313,
+"dead_push": false,
+"deals": [],
+"dropped": [],
+"links": [
+"http://i.imgur.com/DLj7Nus.jpg"
+],
+"model": "free-ai",
+"raw": [],
+"text": "作者finhisky (finhisky)看板Lifeismoney標題[情報] 家樂福 LP 8%時間Fri Jan  1 15:51:57 2027\n\nhttp://i.imgur.com/DLj7Nus.jpg\n\n去年有信用卡10% combo\n今年不知道有沒有活動\n\n--",
+"title": "[情報] 家樂福 LP 8%",
+"ts": 1798789921
+},
+"https://www.ptt.cc/bbs/Lifeismoney/M.1798796605.A.43A.html": {
+"checked": 1798848315,
+"dead_push": false,
+"deals": [
+{
+"category": "餐廳",
+"code": "",
+"deal": "1月週三自取五折",
+"end": "2027-01-28",
+"end_evidence": "1/28  週三要省",
+"link": "",
+"merchant": "Uber Eats",
+"place": "",
+"regions": [
+"全台"
+],
+"start": "2027-01-06",
+"tag": "五折"
+}
+],
+"dropped": [],
+"links": [
+"https://i.imgur.com/HgntxcH.jpeg"
+],
+"model": "free-ai",
+"raw": [
+{
+"category": "餐廳",
+"code": "",
+"deal": "1月週三自取五折",
+"end": "2027-01-28",
+"end_evidence": "1/28  週三要省",
+"link": "",
+"merchant": "Uber Eats",
+"place": "",
+"region": [
+"全台"
+],
+"start": "2027-01-06",
+"tag": "五折"
+}
+],
+"text": "作者sin70 ()看板Lifeismoney標題[情報] Uber Eats 1月週三自取五折時間Fri Jan  1 17:43:23 2027\n今年還有，這個月不知道能領幾帳\n\n這幾個月試下來都是第一週能領的帳號，整個月都能領，除非太晚領額滿\n\nhttps://i.imgur.com/HgntxcH.jpeg\n\n1/6  週三要吃\n1/13 週三要點\n1/20 週三要取\n1/28 週三要省\n\n--",
+"title": "[情報] Uber Eats 1月週三自取五折",
+"ts": 1798796605
 }
 }
